@@ -1,0 +1,12 @@
+{
+  "name": "Better Habits · Attention Studio",
+  "short_name": "Better Habits",
+  "description": "An offline habit tracker with forgiving streaks, challenges and progress.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone"],
+  "background_color": "#F7F5F0",
+  "theme_color": "#5F6B5D",
+  "icons": [{"src":"./icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
